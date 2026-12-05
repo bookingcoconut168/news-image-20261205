@@ -1,10 +1,10 @@
-# news-image-20261205
+# news-image-20261205 — One image of Saturday 5 December 2026
 
-[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/bookingcoconut168/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![news-image-20261205 competition](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/bookingcoconut168/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/bookingcoconut168/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-One image summing up Saturday 5 December 2026's world news: ex-Trump aide John Bolton jailed for six months, Nvidia sinking 7.8% in an AI sell-off, Gambia voting as Barrow seeks a third term, Trump pardoning Billie Holiday 79 years after her 1947 conviction, the Fort Hood firing squad cleared for today, and a blast killing five at Russia's Sarov nuclear centre. Drawn as a front-page infographic; the program copies the image to the output.
+This entry is a front-page infographic summing up the world news of Saturday 5 December 2026: the lead story is John Bolton jailed for six months, followed by the Nvidia sell-off, the Gambia presidential vote, the posthumous pardon of Billie Holiday, and the Fort Hood execution going ahead, with an ALSO TODAY strip carrying the Sarov blast and the day's other briefs. See the [bounty page](https://make.fun/bounty/news-image-20261205) for the live leaderboard.
 
 ## Run it
 
@@ -12,6 +12,8 @@ One image summing up Saturday 5 December 2026's world news: ex-Trump aide John B
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+The program checks `entry.png` (PNG signature, IHDR, at most 1024x1024 and 1 MiB, ending in IEND) and writes the validated copy to `$MAKEFUN_OUTPUT_DIR/entry.png`.
+
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=2qj54jr9&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
+Built for [make.fun](https://make.fun/?ref=2qj54jr9) — referral code `2qj54jr9`.
